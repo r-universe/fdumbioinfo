@@ -29,6 +29,9 @@
 [submodule "moalstringdboa"]
 	path = moalstringdboa
 	url = https://github.com/fdumbioinfo/moalstringdboa
+[submodule "moalstringdbpt"]
+	path = moalstringdbpt
+	url = https://github.com/fdumbioinfo/moalstringdbpt
 [submodule "moalstringdbrn"]
 	path = moalstringdbrn
 	url = https://github.com/fdumbioinfo/moalstringdbrn
