@@ -19,19 +19,19 @@
 	url = https://github.com/fdumbioinfo/moalannotgene
 [submodule "moalstringdbbt"]
 	path = moalstringdbbt
-	url = https://github.com/fdumbioinfo/moalstringdboa
+	url = https://github.com/fdumbioinfo/moalstringdbbt
 [submodule "moalstringdbce"]
 	path = moalstringdbce
-	url = https://github.com/fdumbioinfo/moalstringdbpt
+	url = https://github.com/fdumbioinfo/moalstringdbce
 [submodule "moalstringdbdm"]
 	path = moalstringdbdm
-	url = https://github.com/fdumbioinfo/moalstringdbpt
+	url = https://github.com/fdumbioinfo/moalstringdbdm
 [submodule "moalstringdbdr"]
 	path = moalstringdbdr
-	url = https://github.com/fdumbioinfo/moalstringdbpt
+	url = https://github.com/fdumbioinfo/moalstringdbdr
 [submodule "moalstringdbgg"]
 	path = moalstringdbgg
-	url = https://github.com/fdumbioinfo/moalstringdbpt
+	url = https://github.com/fdumbioinfo/moalstringdbgg
 [submodule "moalstringdbhs"]
 	path = moalstringdbhs
 	url = https://github.com/fdumbioinfo/moalstringdbhs
@@ -40,16 +40,16 @@
 	url = https://github.com/fdumbioinfo/moalstringdbmm
 [submodule "moalstringdboa"]
 	path = moalstringdboa
-	url = https://github.com/fdumbioinfo/moalstringdbpt
+	url = https://github.com/fdumbioinfo/moalstringdboa
 [submodule "moalstringdbpt"]
 	path = moalstringdbpt
-	url = https://github.com/fdumbioinfo/moalstringdbss
+	url = https://github.com/fdumbioinfo/moalstringdbpt
 [submodule "moalstringdbrn"]
 	path = moalstringdbrn
 	url = https://github.com/fdumbioinfo/moalstringdbrn
 [submodule "moalstringdbss"]
 	path = moalstringdbss
-	url = https://github.com/fdumbioinfo/moalstringdbdr
+	url = https://github.com/fdumbioinfo/moalstringdbss
 [submodule "moalstringdbxt"]
 	path = moalstringdbxt
-	url = https://github.com/fdumbioinfo/moalstringdbpt
+	url = https://github.com/fdumbioinfo/moalstringdbxt
